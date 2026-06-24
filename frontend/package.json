@@ -1,0 +1,11 @@
+{
+  "name": "foodreview-frontend",
+  "version": "1.0.0",
+  "description": "ระบบ Review อาหาร Frontend",
+  "scripts": {
+    "start": "http-server -p 5050 -c-1"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
